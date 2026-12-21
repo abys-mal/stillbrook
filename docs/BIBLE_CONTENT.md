@@ -13,9 +13,9 @@ The local build reads five checksum-pinned USFX archives. All five contain the 6
 
 Source statements and rights records. [KJV archive](https://ebible.org/details.php?id=eng-kjv) · [Cambridge KJV rights notice](https://assets.cambridge.org/97805211/63347/copyright/9780521163347_copyright_info.pdf) · [WEB publisher](https://ebible.org/details.php?id=engwebp) · [Berean publisher](https://www.bereanbible.com/bsb-book.pdf) · [Simplified archive](https://ebible.org/details.php?id=cmn-cu89s) · [Traditional archive](https://ebible.org/details.php?id=cmn-cu89t) · [Simplified edition records](https://arc.dbs.org/data/scripture/CMNUNNP/) · [Simplified Shen rights record](https://arc.dbs.org/data/scripture/CMNCUNPS/) · [Traditional Shangti rights record](https://arc.dbs.org/data/scripture/CMNNPTS/) · [OpenBible.info source and license](https://www.openbible.info/labs/cross-references/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-The full Chinese packs and their generated featured passages are private-playtest assets. The KJV pack and its featured excerpts are also held from the candidate Git inventory pending territory review. Git ignores all six files. Public build and source checks enforce the separate CUV and UK KJV holds. Phase 9F.4B documents the exact file comparisons and prepares an isolated FHL CUV review candidate. [Public build gate](DISTRIBUTION.md#private-builds-and-the-public-content-gate) · Phase 9F.4B findings
+The public v0.1.0 release includes both exact eBible.org CUV packs and their featured excerpts, and the full KJV with notes, headings and its Crown rights notice. The owner’s authorization and documented uncertainties are recorded in the [public content scope](PUBLIC-DISTRIBUTION-CONTENT.md). The FHL reference text remains a separate review candidate.
 
-## Phase 9F.1 edition investigation
+## Chinese edition provenance
 
 Checked December 10, 2026. Both pinned zip files contain the edition's USFX XML, book names, edition metadata, vernacular data, rights HTML and signature materials. The source URLs and exact archive and pack hashes are in the checksummed catalog. Each installed Chinese pack has 66 books, 1,189 chapters, 31,021 source verse entries and 1,013 footnotes. That shared count does not establish that the text is identical to another distributed edition.
 
@@ -40,6 +40,6 @@ USFM book IDs, chapters and normalized English verse anchors are the annotation 
 
 Ten topic guides are an original Stillbrook reference-only selection. Their reference strings are checked against the canonical catalog and their entries are not generated at runtime.
 
-## Phase 9F.4 archive comparison
+## Archive comparison
 
 The archived `copr.htm` files in the two exact CUV ZIPs give eBible.org’s public-domain label. Neither archive supplies edition-specific evidence reconciling the United Bible Societies claims. The two eBible packs align on all 31,021 source verse entries. Removing punctuation and spacing and converting the Traditional text with the installed OpenCC configuration leaves 5,126 differing verse strings, including Shen versus Shangti terminology. This comparison distinguishes the two installed editions. It does not assign when each wording difference entered the text or rule out conversion artifacts. Each has 1,013 source footnotes and the packed heading counts differ (739 Simplified, 740 Traditional). Stripping headings and footnotes would still leave the edition conflict in the verse text. Exact edition and territory assessment
