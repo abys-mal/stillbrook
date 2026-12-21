@@ -1,0 +1,21 @@
+@layer components {
+  .data-panels { display: grid; gap: 14px; max-width: 810px; }
+  .data-panel { padding: clamp(14px, 3vw, 23px); min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  .data-panel h2, .data-panel > summary { display: flex; align-items: center; gap: 9px; font-size: 1.24rem; font-weight: 650; }
+  .data-panel summary { cursor: pointer; }
+  .data-panel summary + p, .data-panel h2 + p { margin-block: .65rem; }
+  .data-panel > .inline-actions { margin-block: 12px 0; }
+  .data-detail { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .data-detail p { margin-block: .45rem; }
+  .data-number { max-width: 180px; margin-block: .75rem; }
+  .data-path { overflow-wrap: anywhere; }
+  .data-usage { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .38rem 1rem; margin: 13px 0; }
+  .data-usage dd { text-align: end; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .data-pack-list { list-style: none; padding: 0; margin-block-start: 10px; }
+  .data-pack-list > li { display: grid; gap: .45rem; border-top: 1px solid var(--line); padding-block: .8rem; }
+  .data-pack-list p { margin-block: .28rem; }
+  .data-pack-list small { display: block; color: var(--muted); }
+  .data-dialog { width: min(520px, calc(100% - 26px)); padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); }
+  .data-dialog p { margin-block: 10px 16px; }
+  .data-dialog::backdrop { background: #10201ab0; }
+}

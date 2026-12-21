@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "fontTools": "4.58.1",
+  "fonts": [
+    {
+      "family": "Stillbrook Scripture SC",
+      "file": "sc.ttf",
+      "sha256": "ea0545d6163dceb48de3ba92f7232fa5b176b7cb2c6f4856debae93e2e73cb1b",
+      "license": "OFL-1.1",
+      "notice": "sc-OFL.txt",
+      "noticeSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+      "sourceFont": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "sourceSha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "sourceNotice": "https://raw.githubusercontent.com/google/fonts/2894aab31764f10f29c421bdfd2340d3b382d384/ofl/notosanssc/OFL.txt"
+    },
+    {
+      "family": "Stillbrook Scripture TC",
+      "file": "tc.ttf",
+      "sha256": "bc8336ce1881e2a7948976d083d44f8cf2a0e89dd3fd97e34dd74d13b6fa0875",
+      "license": "OFL-1.1",
+      "notice": "tc-OFL.txt",
+      "noticeSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "copyright": "(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+      "sourceFont": "https://raw.githubusercontent.com/google/fonts/b950a7257470b900078f2bf3223823a8602de7e1/ofl/notosanstc/NotoSansTC%5Bwght%5D.ttf",
+      "sourceSha256": "864727d210d54f2537bbe23b3a839436c3992af72de9322af5270897246bd44f",
+      "sourceNotice": "https://raw.githubusercontent.com/google/fonts/b950a7257470b900078f2bf3223823a8602de7e1/ofl/notosanstc/OFL.txt"
+    },
+    {
+      "family": "Stillbrook Display Serif",
+      "file": "serif.ttf",
+      "sha256": "299c57ab3e776956ed794bb7ed9626ad74f0f462f1bdd82d90cdaca3f79fb00a",
+      "license": "OFL-1.1",
+      "notice": "serif-OFL.txt",
+      "noticeSha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "copyright": "Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name \"Lora\".",
+      "sourceFont": "https://raw.githubusercontent.com/google/fonts/b4c417dfee46b06751f094f0362b2d7a7e8c5eb3/ofl/lora/Lora%5Bwght%5D.ttf",
+      "sourceSha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+      "sourceNotice": "https://raw.githubusercontent.com/google/fonts/b4c417dfee46b06751f094f0362b2d7a7e8c5eb3/ofl/lora/OFL.txt"
+    },
+    {
+      "family": "Stillbrook Display Sans",
+      "file": "sans.ttf",
+      "sha256": "c219d1481709a477b9093c180747126fa243674075ec896a2fd351449929ae27",
+      "license": "OFL-1.1",
+      "notice": "sans-OFL.txt",
+      "noticeSha256": "09746787287a289323b0ec3cff4d1a4a801331b82b7207c1e186f5d26619a392",
+      "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+      "sourceFont": "https://raw.githubusercontent.com/google/fonts/4591e3457ab8be6d70167aa6818922b91e78ab2d/ofl/sourcesans3/SourceSans3%5Bwght%5D.ttf",
+      "sourceSha256": "042fe2cc0b933e328410d7acbd0aa6a1873dca5aef81875f4bc214b08825c7b9",
+      "sourceNotice": "https://raw.githubusercontent.com/google/fonts/4591e3457ab8be6d70167aa6818922b91e78ab2d/ofl/sourcesans3/OFL.txt"
+    }
+  ]
+}

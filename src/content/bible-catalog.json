@@ -1,0 +1,2255 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "GEN",
+      "names": {
+        "en": "Genesis",
+        "zh-Hans": "创世记",
+        "zh-Hant": "創世記"
+      },
+      "aliases": [
+        "Gen"
+      ],
+      "chapters": [
+        31,
+        25,
+        24,
+        26,
+        32,
+        22,
+        24,
+        22,
+        29,
+        32,
+        32,
+        20,
+        18,
+        24,
+        21,
+        16,
+        27,
+        33,
+        38,
+        18,
+        34,
+        24,
+        20,
+        67,
+        34,
+        35,
+        46,
+        22,
+        35,
+        43,
+        55,
+        32,
+        20,
+        31,
+        29,
+        43,
+        36,
+        30,
+        23,
+        23,
+        57,
+        38,
+        34,
+        34,
+        28,
+        34,
+        31,
+        22,
+        33,
+        26
+      ]
+    },
+    {
+      "id": "EXO",
+      "names": {
+        "en": "Exodus",
+        "zh-Hans": "出埃及记",
+        "zh-Hant": "出埃及記"
+      },
+      "aliases": [
+        "Exod",
+        "Exo"
+      ],
+      "chapters": [
+        22,
+        25,
+        22,
+        31,
+        23,
+        30,
+        25,
+        32,
+        35,
+        29,
+        10,
+        51,
+        22,
+        31,
+        27,
+        36,
+        16,
+        27,
+        25,
+        26,
+        36,
+        31,
+        33,
+        18,
+        40,
+        37,
+        21,
+        43,
+        46,
+        38,
+        18,
+        35,
+        23,
+        35,
+        35,
+        38,
+        29,
+        31,
+        43,
+        38
+      ]
+    },
+    {
+      "id": "LEV",
+      "names": {
+        "en": "Leviticus",
+        "zh-Hans": "利未记",
+        "zh-Hant": "利未記"
+      },
+      "aliases": [
+        "Lev"
+      ],
+      "chapters": [
+        17,
+        16,
+        17,
+        35,
+        19,
+        30,
+        38,
+        36,
+        24,
+        20,
+        47,
+        8,
+        59,
+        57,
+        33,
+        34,
+        16,
+        30,
+        37,
+        27,
+        24,
+        33,
+        44,
+        23,
+        55,
+        46,
+        34
+      ]
+    },
+    {
+      "id": "NUM",
+      "names": {
+        "en": "Numbers",
+        "zh-Hans": "民数记",
+        "zh-Hant": "民數記"
+      },
+      "aliases": [
+        "Num"
+      ],
+      "chapters": [
+        54,
+        34,
+        51,
+        49,
+        31,
+        27,
+        89,
+        26,
+        23,
+        36,
+        35,
+        16,
+        33,
+        45,
+        41,
+        50,
+        13,
+        32,
+        22,
+        29,
+        35,
+        41,
+        30,
+        25,
+        18,
+        65,
+        23,
+        31,
+        40,
+        16,
+        54,
+        42,
+        56,
+        29,
+        34,
+        13
+      ]
+    },
+    {
+      "id": "DEU",
+      "names": {
+        "en": "Deuteronomy",
+        "zh-Hans": "申命记",
+        "zh-Hant": "申命記"
+      },
+      "aliases": [
+        "Deut",
+        "Deu"
+      ],
+      "chapters": [
+        46,
+        37,
+        29,
+        49,
+        33,
+        25,
+        26,
+        20,
+        29,
+        22,
+        32,
+        32,
+        18,
+        29,
+        23,
+        22,
+        20,
+        22,
+        21,
+        20,
+        23,
+        30,
+        25,
+        22,
+        19,
+        19,
+        26,
+        68,
+        29,
+        20,
+        30,
+        52,
+        29,
+        12
+      ]
+    },
+    {
+      "id": "JOS",
+      "names": {
+        "en": "Joshua",
+        "zh-Hans": "约书亚记",
+        "zh-Hant": "約書亞記"
+      },
+      "aliases": [
+        "Josh",
+        "Jos"
+      ],
+      "chapters": [
+        18,
+        24,
+        17,
+        24,
+        15,
+        27,
+        26,
+        35,
+        27,
+        43,
+        23,
+        24,
+        33,
+        15,
+        63,
+        10,
+        18,
+        28,
+        51,
+        9,
+        45,
+        34,
+        16,
+        33
+      ]
+    },
+    {
+      "id": "JDG",
+      "names": {
+        "en": "Judges",
+        "zh-Hans": "士师记",
+        "zh-Hant": "士師記"
+      },
+      "aliases": [
+        "Judg",
+        "Jdg"
+      ],
+      "chapters": [
+        36,
+        23,
+        31,
+        24,
+        31,
+        40,
+        25,
+        35,
+        57,
+        18,
+        40,
+        15,
+        25,
+        20,
+        20,
+        31,
+        13,
+        31,
+        30,
+        48,
+        25
+      ]
+    },
+    {
+      "id": "RUT",
+      "names": {
+        "en": "Ruth",
+        "zh-Hans": "路得记",
+        "zh-Hant": "路得記"
+      },
+      "aliases": [
+        "Ruth",
+        "Rut"
+      ],
+      "chapters": [
+        22,
+        23,
+        18,
+        22
+      ]
+    },
+    {
+      "id": "1SA",
+      "names": {
+        "en": "1 Samuel",
+        "zh-Hans": "撒母耳记上",
+        "zh-Hant": "撒母耳記上"
+      },
+      "aliases": [
+        "1Sam",
+        "1Sa"
+      ],
+      "chapters": [
+        28,
+        36,
+        21,
+        22,
+        12,
+        21,
+        17,
+        22,
+        27,
+        27,
+        15,
+        25,
+        23,
+        52,
+        35,
+        23,
+        58,
+        30,
+        24,
+        42,
+        15,
+        23,
+        29,
+        22,
+        44,
+        25,
+        12,
+        25,
+        11,
+        31,
+        13
+      ]
+    },
+    {
+      "id": "2SA",
+      "names": {
+        "en": "2 Samuel",
+        "zh-Hans": "撒母耳记下",
+        "zh-Hant": "撒母耳記下"
+      },
+      "aliases": [
+        "2Sam",
+        "2Sa"
+      ],
+      "chapters": [
+        27,
+        32,
+        39,
+        12,
+        25,
+        23,
+        29,
+        18,
+        13,
+        19,
+        27,
+        31,
+        39,
+        33,
+        37,
+        23,
+        29,
+        33,
+        43,
+        26,
+        22,
+        51,
+        39,
+        25
+      ]
+    },
+    {
+      "id": "1KI",
+      "names": {
+        "en": "1 Kings",
+        "zh-Hans": "列王纪上",
+        "zh-Hant": "列王紀上"
+      },
+      "aliases": [
+        "1Kgs",
+        "1Ki"
+      ],
+      "chapters": [
+        53,
+        46,
+        28,
+        34,
+        18,
+        38,
+        51,
+        66,
+        28,
+        29,
+        43,
+        33,
+        34,
+        31,
+        34,
+        34,
+        24,
+        46,
+        21,
+        43,
+        29,
+        53
+      ]
+    },
+    {
+      "id": "2KI",
+      "names": {
+        "en": "2 Kings",
+        "zh-Hans": "列王纪下",
+        "zh-Hant": "列王紀下"
+      },
+      "aliases": [
+        "2Kgs",
+        "2Ki"
+      ],
+      "chapters": [
+        18,
+        25,
+        27,
+        44,
+        27,
+        33,
+        20,
+        29,
+        37,
+        36,
+        21,
+        21,
+        25,
+        29,
+        38,
+        20,
+        41,
+        37,
+        37,
+        21,
+        26,
+        20,
+        37,
+        20,
+        30
+      ]
+    },
+    {
+      "id": "1CH",
+      "names": {
+        "en": "1 Chronicles",
+        "zh-Hans": "历代志上",
+        "zh-Hant": "歷代志上"
+      },
+      "aliases": [
+        "1Chr",
+        "1Ch"
+      ],
+      "chapters": [
+        54,
+        55,
+        24,
+        43,
+        26,
+        81,
+        40,
+        40,
+        44,
+        14,
+        47,
+        40,
+        14,
+        17,
+        29,
+        43,
+        27,
+        17,
+        19,
+        8,
+        30,
+        19,
+        32,
+        31,
+        31,
+        32,
+        34,
+        21,
+        30
+      ]
+    },
+    {
+      "id": "2CH",
+      "names": {
+        "en": "2 Chronicles",
+        "zh-Hans": "历代志下",
+        "zh-Hant": "歷代志下"
+      },
+      "aliases": [
+        "2Chr",
+        "2Ch"
+      ],
+      "chapters": [
+        17,
+        18,
+        17,
+        22,
+        14,
+        42,
+        22,
+        18,
+        31,
+        19,
+        23,
+        16,
+        22,
+        15,
+        19,
+        14,
+        19,
+        34,
+        11,
+        37,
+        20,
+        12,
+        21,
+        27,
+        28,
+        23,
+        9,
+        27,
+        36,
+        27,
+        21,
+        33,
+        25,
+        33,
+        27,
+        23
+      ]
+    },
+    {
+      "id": "EZR",
+      "names": {
+        "en": "Ezra",
+        "zh-Hans": "以斯拉记",
+        "zh-Hant": "以斯拉記"
+      },
+      "aliases": [
+        "Ezra",
+        "Ezr"
+      ],
+      "chapters": [
+        11,
+        70,
+        13,
+        24,
+        17,
+        22,
+        28,
+        36,
+        15,
+        44
+      ]
+    },
+    {
+      "id": "NEH",
+      "names": {
+        "en": "Nehemiah",
+        "zh-Hans": "尼希米记",
+        "zh-Hant": "尼希米記"
+      },
+      "aliases": [
+        "Neh"
+      ],
+      "chapters": [
+        11,
+        20,
+        32,
+        23,
+        19,
+        19,
+        73,
+        18,
+        38,
+        39,
+        36,
+        47,
+        31
+      ]
+    },
+    {
+      "id": "EST",
+      "names": {
+        "en": "Esther",
+        "zh-Hans": "以斯帖记",
+        "zh-Hant": "以斯帖記"
+      },
+      "aliases": [
+        "Esth",
+        "Est"
+      ],
+      "chapters": [
+        22,
+        23,
+        15,
+        17,
+        14,
+        14,
+        10,
+        17,
+        32,
+        3
+      ]
+    },
+    {
+      "id": "JOB",
+      "names": {
+        "en": "Job",
+        "zh-Hans": "约伯记",
+        "zh-Hant": "約伯記"
+      },
+      "aliases": [
+        "Job"
+      ],
+      "chapters": [
+        22,
+        13,
+        26,
+        21,
+        27,
+        30,
+        21,
+        22,
+        35,
+        22,
+        20,
+        25,
+        28,
+        22,
+        35,
+        22,
+        16,
+        21,
+        29,
+        29,
+        34,
+        30,
+        17,
+        25,
+        6,
+        14,
+        23,
+        28,
+        25,
+        31,
+        40,
+        22,
+        33,
+        37,
+        16,
+        33,
+        24,
+        41,
+        30,
+        24,
+        34,
+        17
+      ]
+    },
+    {
+      "id": "PSA",
+      "names": {
+        "en": "Psalms",
+        "zh-Hans": "诗篇",
+        "zh-Hant": "詩篇"
+      },
+      "aliases": [
+        "Ps",
+        "Psa"
+      ],
+      "chapters": [
+        6,
+        12,
+        8,
+        8,
+        12,
+        10,
+        17,
+        9,
+        20,
+        18,
+        7,
+        8,
+        6,
+        7,
+        5,
+        11,
+        15,
+        50,
+        14,
+        9,
+        13,
+        31,
+        6,
+        10,
+        22,
+        12,
+        14,
+        9,
+        11,
+        12,
+        24,
+        11,
+        22,
+        22,
+        28,
+        12,
+        40,
+        22,
+        13,
+        17,
+        13,
+        11,
+        5,
+        26,
+        17,
+        11,
+        9,
+        14,
+        20,
+        23,
+        19,
+        9,
+        6,
+        7,
+        23,
+        13,
+        11,
+        11,
+        17,
+        12,
+        8,
+        12,
+        11,
+        10,
+        13,
+        20,
+        7,
+        35,
+        36,
+        5,
+        24,
+        20,
+        28,
+        23,
+        10,
+        12,
+        20,
+        72,
+        13,
+        19,
+        16,
+        8,
+        18,
+        12,
+        13,
+        17,
+        7,
+        18,
+        52,
+        17,
+        16,
+        15,
+        5,
+        23,
+        11,
+        13,
+        12,
+        9,
+        9,
+        5,
+        8,
+        28,
+        22,
+        35,
+        45,
+        48,
+        43,
+        13,
+        31,
+        7,
+        10,
+        10,
+        9,
+        8,
+        18,
+        19,
+        2,
+        29,
+        176,
+        7,
+        8,
+        9,
+        4,
+        8,
+        5,
+        6,
+        5,
+        6,
+        8,
+        8,
+        3,
+        18,
+        3,
+        3,
+        21,
+        26,
+        9,
+        8,
+        24,
+        13,
+        10,
+        7,
+        12,
+        15,
+        21,
+        10,
+        20,
+        14,
+        9,
+        6
+      ]
+    },
+    {
+      "id": "PRO",
+      "names": {
+        "en": "Proverbs",
+        "zh-Hans": "箴言",
+        "zh-Hant": "箴言"
+      },
+      "aliases": [
+        "Prov",
+        "Pro"
+      ],
+      "chapters": [
+        33,
+        22,
+        35,
+        27,
+        23,
+        35,
+        27,
+        36,
+        18,
+        32,
+        31,
+        28,
+        25,
+        35,
+        33,
+        33,
+        28,
+        24,
+        29,
+        30,
+        31,
+        29,
+        35,
+        34,
+        28,
+        28,
+        27,
+        28,
+        27,
+        33,
+        31
+      ]
+    },
+    {
+      "id": "ECC",
+      "names": {
+        "en": "Ecclesiastes",
+        "zh-Hans": "传道书",
+        "zh-Hant": "傳道書"
+      },
+      "aliases": [
+        "Eccl",
+        "Ecc"
+      ],
+      "chapters": [
+        18,
+        26,
+        22,
+        16,
+        20,
+        12,
+        29,
+        17,
+        18,
+        20,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "SNG",
+      "names": {
+        "en": "Song of Solomon",
+        "zh-Hans": "雅歌",
+        "zh-Hant": "雅歌"
+      },
+      "aliases": [
+        "Song",
+        "Sng"
+      ],
+      "chapters": [
+        17,
+        17,
+        11,
+        16,
+        16,
+        13,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "ISA",
+      "names": {
+        "en": "Isaiah",
+        "zh-Hans": "以赛亚书",
+        "zh-Hant": "以賽亞書"
+      },
+      "aliases": [
+        "Isa"
+      ],
+      "chapters": [
+        31,
+        22,
+        26,
+        6,
+        30,
+        13,
+        25,
+        22,
+        21,
+        34,
+        16,
+        6,
+        22,
+        32,
+        9,
+        14,
+        14,
+        7,
+        25,
+        6,
+        17,
+        25,
+        18,
+        23,
+        12,
+        21,
+        13,
+        29,
+        24,
+        33,
+        9,
+        20,
+        24,
+        17,
+        10,
+        22,
+        38,
+        22,
+        8,
+        31,
+        29,
+        25,
+        28,
+        28,
+        25,
+        13,
+        15,
+        22,
+        26,
+        11,
+        23,
+        15,
+        12,
+        17,
+        13,
+        12,
+        21,
+        14,
+        21,
+        22,
+        11,
+        12,
+        19,
+        12,
+        25,
+        24
+      ]
+    },
+    {
+      "id": "JER",
+      "names": {
+        "en": "Jeremiah",
+        "zh-Hans": "耶利米书",
+        "zh-Hant": "耶利米書"
+      },
+      "aliases": [
+        "Jer"
+      ],
+      "chapters": [
+        19,
+        37,
+        25,
+        31,
+        31,
+        30,
+        34,
+        22,
+        26,
+        25,
+        23,
+        17,
+        27,
+        22,
+        21,
+        21,
+        27,
+        23,
+        15,
+        18,
+        14,
+        30,
+        40,
+        10,
+        38,
+        24,
+        22,
+        17,
+        32,
+        24,
+        40,
+        44,
+        26,
+        22,
+        19,
+        32,
+        21,
+        28,
+        18,
+        16,
+        18,
+        22,
+        13,
+        30,
+        5,
+        28,
+        7,
+        47,
+        39,
+        46,
+        64,
+        34
+      ]
+    },
+    {
+      "id": "LAM",
+      "names": {
+        "en": "Lamentations",
+        "zh-Hans": "耶利米哀歌",
+        "zh-Hant": "耶利米哀歌"
+      },
+      "aliases": [
+        "Lam"
+      ],
+      "chapters": [
+        22,
+        22,
+        66,
+        22,
+        22
+      ]
+    },
+    {
+      "id": "EZK",
+      "names": {
+        "en": "Ezekiel",
+        "zh-Hans": "以西结书",
+        "zh-Hant": "以西結書"
+      },
+      "aliases": [
+        "Ezek",
+        "Ezk",
+        "Eze"
+      ],
+      "chapters": [
+        28,
+        10,
+        27,
+        17,
+        17,
+        14,
+        27,
+        18,
+        11,
+        22,
+        25,
+        28,
+        23,
+        23,
+        8,
+        63,
+        24,
+        32,
+        14,
+        49,
+        32,
+        31,
+        49,
+        27,
+        17,
+        21,
+        36,
+        26,
+        21,
+        26,
+        18,
+        32,
+        33,
+        31,
+        15,
+        38,
+        28,
+        23,
+        29,
+        49,
+        26,
+        20,
+        27,
+        31,
+        25,
+        24,
+        23,
+        35
+      ]
+    },
+    {
+      "id": "DAN",
+      "names": {
+        "en": "Daniel",
+        "zh-Hans": "但以理书",
+        "zh-Hant": "但以理書"
+      },
+      "aliases": [
+        "Dan"
+      ],
+      "chapters": [
+        21,
+        49,
+        30,
+        37,
+        31,
+        28,
+        28,
+        27,
+        27,
+        21,
+        45,
+        13
+      ]
+    },
+    {
+      "id": "HOS",
+      "names": {
+        "en": "Hosea",
+        "zh-Hans": "何西阿书",
+        "zh-Hant": "何西阿書"
+      },
+      "aliases": [
+        "Hos"
+      ],
+      "chapters": [
+        11,
+        23,
+        5,
+        19,
+        15,
+        11,
+        16,
+        14,
+        17,
+        15,
+        12,
+        14,
+        16,
+        9
+      ]
+    },
+    {
+      "id": "JOL",
+      "names": {
+        "en": "Joel",
+        "zh-Hans": "约珥书",
+        "zh-Hant": "約珥書"
+      },
+      "aliases": [
+        "Joel",
+        "Jol"
+      ],
+      "chapters": [
+        20,
+        32,
+        21
+      ]
+    },
+    {
+      "id": "AMO",
+      "names": {
+        "en": "Amos",
+        "zh-Hans": "阿摩司书",
+        "zh-Hant": "阿摩司書"
+      },
+      "aliases": [
+        "Amos",
+        "Amo"
+      ],
+      "chapters": [
+        15,
+        16,
+        15,
+        13,
+        27,
+        14,
+        17,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "OBA",
+      "names": {
+        "en": "Obadiah",
+        "zh-Hans": "俄巴底亚书",
+        "zh-Hant": "俄巴底亞書"
+      },
+      "aliases": [
+        "Obad",
+        "Oba"
+      ],
+      "chapters": [
+        21
+      ]
+    },
+    {
+      "id": "JON",
+      "names": {
+        "en": "Jonah",
+        "zh-Hans": "约拿书",
+        "zh-Hant": "約拿書"
+      },
+      "aliases": [
+        "Jonah",
+        "Jon"
+      ],
+      "chapters": [
+        17,
+        10,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "MIC",
+      "names": {
+        "en": "Micah",
+        "zh-Hans": "弥迦书",
+        "zh-Hant": "彌迦書"
+      },
+      "aliases": [
+        "Mic"
+      ],
+      "chapters": [
+        16,
+        13,
+        12,
+        13,
+        15,
+        16,
+        20
+      ]
+    },
+    {
+      "id": "NAM",
+      "names": {
+        "en": "Nahum",
+        "zh-Hans": "那鸿书",
+        "zh-Hant": "那鴻書"
+      },
+      "aliases": [
+        "Nah",
+        "Nam"
+      ],
+      "chapters": [
+        15,
+        13,
+        19
+      ]
+    },
+    {
+      "id": "HAB",
+      "names": {
+        "en": "Habakkuk",
+        "zh-Hans": "哈巴谷书",
+        "zh-Hant": "哈巴谷書"
+      },
+      "aliases": [
+        "Hab"
+      ],
+      "chapters": [
+        17,
+        20,
+        19
+      ]
+    },
+    {
+      "id": "ZEP",
+      "names": {
+        "en": "Zephaniah",
+        "zh-Hans": "西番雅书",
+        "zh-Hant": "西番雅書"
+      },
+      "aliases": [
+        "Zeph",
+        "Zep"
+      ],
+      "chapters": [
+        18,
+        15,
+        20
+      ]
+    },
+    {
+      "id": "HAG",
+      "names": {
+        "en": "Haggai",
+        "zh-Hans": "哈该书",
+        "zh-Hant": "哈該書"
+      },
+      "aliases": [
+        "Hag"
+      ],
+      "chapters": [
+        15,
+        23
+      ]
+    },
+    {
+      "id": "ZEC",
+      "names": {
+        "en": "Zechariah",
+        "zh-Hans": "撒迦利亚书",
+        "zh-Hant": "撒迦利亞書"
+      },
+      "aliases": [
+        "Zech",
+        "Zec"
+      ],
+      "chapters": [
+        21,
+        13,
+        10,
+        14,
+        11,
+        15,
+        14,
+        23,
+        17,
+        12,
+        17,
+        14,
+        9,
+        21
+      ]
+    },
+    {
+      "id": "MAL",
+      "names": {
+        "en": "Malachi",
+        "zh-Hans": "玛拉基书",
+        "zh-Hant": "瑪拉基書"
+      },
+      "aliases": [
+        "Mal"
+      ],
+      "chapters": [
+        14,
+        17,
+        18,
+        6
+      ]
+    },
+    {
+      "id": "MAT",
+      "names": {
+        "en": "Matthew",
+        "zh-Hans": "马太福音",
+        "zh-Hant": "馬太福音"
+      },
+      "aliases": [
+        "Matt",
+        "Mat"
+      ],
+      "chapters": [
+        25,
+        23,
+        17,
+        25,
+        48,
+        34,
+        29,
+        34,
+        38,
+        42,
+        30,
+        50,
+        58,
+        36,
+        39,
+        28,
+        27,
+        35,
+        30,
+        34,
+        46,
+        46,
+        39,
+        51,
+        46,
+        75,
+        66,
+        20
+      ]
+    },
+    {
+      "id": "MRK",
+      "names": {
+        "en": "Mark",
+        "zh-Hans": "马可福音",
+        "zh-Hant": "馬可福音"
+      },
+      "aliases": [
+        "Mark",
+        "Mrk"
+      ],
+      "chapters": [
+        45,
+        28,
+        35,
+        41,
+        43,
+        56,
+        37,
+        38,
+        50,
+        52,
+        33,
+        44,
+        37,
+        72,
+        47,
+        20
+      ]
+    },
+    {
+      "id": "LUK",
+      "names": {
+        "en": "Luke",
+        "zh-Hans": "路加福音",
+        "zh-Hant": "路加福音"
+      },
+      "aliases": [
+        "Luke",
+        "Luk"
+      ],
+      "chapters": [
+        80,
+        52,
+        38,
+        44,
+        39,
+        49,
+        50,
+        56,
+        62,
+        42,
+        54,
+        59,
+        35,
+        35,
+        32,
+        31,
+        37,
+        43,
+        48,
+        47,
+        38,
+        71,
+        56,
+        53
+      ]
+    },
+    {
+      "id": "JHN",
+      "names": {
+        "en": "John",
+        "zh-Hans": "约翰福音",
+        "zh-Hant": "約翰福音"
+      },
+      "aliases": [
+        "John",
+        "Jhn"
+      ],
+      "chapters": [
+        51,
+        25,
+        36,
+        54,
+        47,
+        71,
+        53,
+        59,
+        41,
+        42,
+        57,
+        50,
+        38,
+        31,
+        27,
+        33,
+        26,
+        40,
+        42,
+        31,
+        25
+      ]
+    },
+    {
+      "id": "ACT",
+      "names": {
+        "en": "Acts",
+        "zh-Hans": "使徒行传",
+        "zh-Hant": "使徒行傳"
+      },
+      "aliases": [
+        "Acts",
+        "Act"
+      ],
+      "chapters": [
+        26,
+        47,
+        26,
+        37,
+        42,
+        15,
+        60,
+        40,
+        43,
+        48,
+        30,
+        25,
+        52,
+        28,
+        41,
+        40,
+        34,
+        28,
+        41,
+        38,
+        40,
+        30,
+        35,
+        27,
+        27,
+        32,
+        44,
+        31
+      ]
+    },
+    {
+      "id": "ROM",
+      "names": {
+        "en": "Romans",
+        "zh-Hans": "罗马书",
+        "zh-Hant": "羅馬書"
+      },
+      "aliases": [
+        "Rom"
+      ],
+      "chapters": [
+        32,
+        29,
+        31,
+        25,
+        21,
+        23,
+        25,
+        39,
+        33,
+        21,
+        36,
+        21,
+        14,
+        26,
+        33,
+        27
+      ]
+    },
+    {
+      "id": "1CO",
+      "names": {
+        "en": "1 Corinthians",
+        "zh-Hans": "哥林多前书",
+        "zh-Hant": "哥林多前書"
+      },
+      "aliases": [
+        "1Cor",
+        "1Co"
+      ],
+      "chapters": [
+        31,
+        16,
+        23,
+        21,
+        13,
+        20,
+        40,
+        13,
+        27,
+        33,
+        34,
+        31,
+        13,
+        40,
+        58,
+        24
+      ]
+    },
+    {
+      "id": "2CO",
+      "names": {
+        "en": "2 Corinthians",
+        "zh-Hans": "哥林多后书",
+        "zh-Hant": "哥林多後書"
+      },
+      "aliases": [
+        "2Cor",
+        "2Co"
+      ],
+      "chapters": [
+        24,
+        17,
+        18,
+        18,
+        21,
+        18,
+        16,
+        24,
+        15,
+        18,
+        33,
+        21,
+        14
+      ]
+    },
+    {
+      "id": "GAL",
+      "names": {
+        "en": "Galatians",
+        "zh-Hans": "加拉太书",
+        "zh-Hant": "加拉太書"
+      },
+      "aliases": [
+        "Gal"
+      ],
+      "chapters": [
+        24,
+        21,
+        29,
+        31,
+        26,
+        18
+      ]
+    },
+    {
+      "id": "EPH",
+      "names": {
+        "en": "Ephesians",
+        "zh-Hans": "以弗所书",
+        "zh-Hant": "以弗所書"
+      },
+      "aliases": [
+        "Eph"
+      ],
+      "chapters": [
+        23,
+        22,
+        21,
+        32,
+        33,
+        24
+      ]
+    },
+    {
+      "id": "PHP",
+      "names": {
+        "en": "Philippians",
+        "zh-Hans": "腓立比书",
+        "zh-Hant": "腓立比書"
+      },
+      "aliases": [
+        "Phil",
+        "Php"
+      ],
+      "chapters": [
+        30,
+        30,
+        21,
+        23
+      ]
+    },
+    {
+      "id": "COL",
+      "names": {
+        "en": "Colossians",
+        "zh-Hans": "歌罗西书",
+        "zh-Hant": "歌羅西書"
+      },
+      "aliases": [
+        "Col"
+      ],
+      "chapters": [
+        29,
+        23,
+        25,
+        18
+      ]
+    },
+    {
+      "id": "1TH",
+      "names": {
+        "en": "1 Thessalonians",
+        "zh-Hans": "帖撒罗尼迦前书",
+        "zh-Hant": "帖撒羅尼迦前書"
+      },
+      "aliases": [
+        "1Thess",
+        "1Th"
+      ],
+      "chapters": [
+        10,
+        20,
+        13,
+        18,
+        28
+      ]
+    },
+    {
+      "id": "2TH",
+      "names": {
+        "en": "2 Thessalonians",
+        "zh-Hans": "帖撒罗尼迦后书",
+        "zh-Hant": "帖撒羅尼迦後書"
+      },
+      "aliases": [
+        "2Thess",
+        "2Th"
+      ],
+      "chapters": [
+        12,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "1TI",
+      "names": {
+        "en": "1 Timothy",
+        "zh-Hans": "提摩太前书",
+        "zh-Hant": "提摩太前書"
+      },
+      "aliases": [
+        "1Tim",
+        "1Ti"
+      ],
+      "chapters": [
+        20,
+        15,
+        16,
+        16,
+        25,
+        21
+      ]
+    },
+    {
+      "id": "2TI",
+      "names": {
+        "en": "2 Timothy",
+        "zh-Hans": "提摩太后书",
+        "zh-Hant": "提摩太後書"
+      },
+      "aliases": [
+        "2Tim",
+        "2Ti"
+      ],
+      "chapters": [
+        18,
+        26,
+        17,
+        22
+      ]
+    },
+    {
+      "id": "TIT",
+      "names": {
+        "en": "Titus",
+        "zh-Hans": "提多书",
+        "zh-Hant": "提多書"
+      },
+      "aliases": [
+        "Titus",
+        "Tit"
+      ],
+      "chapters": [
+        16,
+        15,
+        15
+      ]
+    },
+    {
+      "id": "PHM",
+      "names": {
+        "en": "Philemon",
+        "zh-Hans": "腓利门书",
+        "zh-Hant": "腓利門書"
+      },
+      "aliases": [
+        "Phlm",
+        "Phm"
+      ],
+      "chapters": [
+        25
+      ]
+    },
+    {
+      "id": "HEB",
+      "names": {
+        "en": "Hebrews",
+        "zh-Hans": "希伯来书",
+        "zh-Hant": "希伯來書"
+      },
+      "aliases": [
+        "Heb"
+      ],
+      "chapters": [
+        14,
+        18,
+        19,
+        16,
+        14,
+        20,
+        28,
+        13,
+        28,
+        39,
+        40,
+        29,
+        25
+      ]
+    },
+    {
+      "id": "JAS",
+      "names": {
+        "en": "James",
+        "zh-Hans": "雅各书",
+        "zh-Hant": "雅各書"
+      },
+      "aliases": [
+        "Jas"
+      ],
+      "chapters": [
+        27,
+        26,
+        18,
+        17,
+        20
+      ]
+    },
+    {
+      "id": "1PE",
+      "names": {
+        "en": "1 Peter",
+        "zh-Hans": "彼得前书",
+        "zh-Hant": "彼得前書"
+      },
+      "aliases": [
+        "1Pet",
+        "1Pe"
+      ],
+      "chapters": [
+        25,
+        25,
+        22,
+        19,
+        14
+      ]
+    },
+    {
+      "id": "2PE",
+      "names": {
+        "en": "2 Peter",
+        "zh-Hans": "彼得后书",
+        "zh-Hant": "彼得後書"
+      },
+      "aliases": [
+        "2Pet",
+        "2Pe"
+      ],
+      "chapters": [
+        21,
+        22,
+        18
+      ]
+    },
+    {
+      "id": "1JN",
+      "names": {
+        "en": "1 John",
+        "zh-Hans": "约翰一书",
+        "zh-Hant": "約翰一書"
+      },
+      "aliases": [
+        "1John",
+        "1Jn"
+      ],
+      "chapters": [
+        10,
+        29,
+        24,
+        21,
+        21
+      ]
+    },
+    {
+      "id": "2JN",
+      "names": {
+        "en": "2 John",
+        "zh-Hans": "约翰二书",
+        "zh-Hant": "約翰二書"
+      },
+      "aliases": [
+        "2John",
+        "2Jn"
+      ],
+      "chapters": [
+        13
+      ]
+    },
+    {
+      "id": "3JN",
+      "names": {
+        "en": "3 John",
+        "zh-Hans": "约翰三书",
+        "zh-Hant": "約翰三書"
+      },
+      "aliases": [
+        "3John",
+        "3Jn"
+      ],
+      "chapters": [
+        15
+      ]
+    },
+    {
+      "id": "JUD",
+      "names": {
+        "en": "Jude",
+        "zh-Hans": "犹大书",
+        "zh-Hant": "猶大書"
+      },
+      "aliases": [
+        "Jude",
+        "Jud"
+      ],
+      "chapters": [
+        25
+      ]
+    },
+    {
+      "id": "REV",
+      "names": {
+        "en": "Revelation",
+        "zh-Hans": "启示录",
+        "zh-Hant": "啟示錄"
+      },
+      "aliases": [
+        "Rev"
+      ],
+      "chapters": [
+        20,
+        29,
+        22,
+        11,
+        14,
+        17,
+        17,
+        13,
+        21,
+        11,
+        19,
+        18,
+        18,
+        20,
+        8,
+        21,
+        18,
+        24,
+        21,
+        15,
+        27,
+        21
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "kjv",
+      "title": "King James Version",
+      "language": "en",
+      "attribution": "CrossWire Bible Society / eBible.org",
+      "license": "Historical KJV text is public domain in the US. Rights in the Authorized Version in the UK are vested in the Crown.",
+      "version": "1769 standardized text, 2026-11-15 source",
+      "sourceUrl": "https://ebible.org/Scriptures/eng-kjv_usfx.zip",
+      "rightsUrl": "https://ebible.org/details.php?id=eng-kjv",
+      "sourceSha256": "0f0df18d7fe9f6f9c27c5028b8af656971941fa8d34a5473830c5d2c40df6fdd",
+      "sourceSizeBytes": 2825185,
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31102,
+      "footnotes": 6959,
+      "compatibility": "Stillbrook 2 pack schema 1, 66-book canon",
+      "file": "bible/kjv.pack",
+      "sha256": "3cb1a02651288037b20d2b61bb7f35e369e6ac36dfced641d1e4433b65c95cd5",
+      "sizeBytes": 1393278
+    },
+    {
+      "id": "web",
+      "title": "World English Bible",
+      "language": "en",
+      "attribution": "eBible.org",
+      "license": "Public domain. World English Bible is a trademark of eBible.org.",
+      "version": "2020 stable text, 2026-11-24 source",
+      "sourceUrl": "https://ebible.org/Scriptures/engwebp_usfx.zip",
+      "rightsUrl": "https://ebible.org/details.php?id=engwebp",
+      "sourceSha256": "21e3b4fb18cc6627e8f9251ee4273f1182e3540bc5cf78c84ac74eddeb5a72d2",
+      "sourceSizeBytes": 3316213,
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31103,
+      "footnotes": 1228,
+      "compatibility": "Stillbrook 2 pack schema 1, 66-book canon",
+      "file": "bible/web.pack",
+      "sha256": "65e708e7d5250017cc170501ec69472164c3eb0daf3cf595a9964a03347b4654",
+      "sizeBytes": 1322171
+    },
+    {
+      "id": "bsb",
+      "title": "Berean Standard Bible",
+      "language": "en",
+      "attribution": "BSB Publishing, LLC / eBible.org",
+      "license": "Public domain dedication by BSB Publishing, LLC.",
+      "version": "2026-10-30 source",
+      "sourceUrl": "https://ebible.org/Scriptures/engbsb_usfx.zip",
+      "rightsUrl": "https://ebible.org/details.php?id=engbsb",
+      "sourceSha256": "439b3e585d5f0b62933212cf59f9e11c9f98d05fcd57014d3e20749afcebfc40",
+      "sourceSizeBytes": 3083384,
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31086,
+      "footnotes": 4810,
+      "compatibility": "Stillbrook 2 pack schema 1, 66-book canon",
+      "file": "bible/bsb.pack",
+      "sha256": "86d1bc4b4b347d2b7e3419f524d2b2b60701fb7bee6b2822c426d2e264651ae4",
+      "sizeBytes": 1455430
+    },
+    {
+      "id": "cuvs",
+      "title": "新标点和合本",
+      "language": "zh-Hans",
+      "attribution": "eBible.org",
+      "license": "eBible.org labels this archive public domain. Redistribution rights for the exact edition are unresolved.",
+      "version": "2026-11-10 source",
+      "sourceUrl": "https://ebible.org/Scriptures/cmn-cu89s_usfx.zip",
+      "rightsUrl": "https://ebible.org/details.php?id=cmn-cu89s",
+      "sourceSha256": "3491c5c358fafc4e6785e542b6fae1bd0ab9dc7cf7d8e0cf0e90f9584f368a17",
+      "sourceSizeBytes": 1509687,
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31021,
+      "footnotes": 1013,
+      "compatibility": "Stillbrook 2 pack schema 1, 66-book canon",
+      "file": "bible/cuvs.pack",
+      "sha256": "7890aac8e9b35dc6cdc96ebeedcedb379f2cefc2309e74212c0b3cdedadcd505",
+      "sizeBytes": 1250347
+    },
+    {
+      "id": "cuvt",
+      "title": "新標點和合本",
+      "language": "zh-Hant",
+      "attribution": "eBible.org",
+      "license": "eBible.org labels this archive public domain. Redistribution rights for the exact edition are unresolved.",
+      "version": "2026-11-09 source",
+      "sourceUrl": "https://ebible.org/Scriptures/cmn-cu89t_usfx.zip",
+      "rightsUrl": "https://ebible.org/details.php?id=cmn-cu89t",
+      "sourceSha256": "512410390f721e3bb0d6c096213b196609e45508c98c7d5e2710fab2607c7a01",
+      "sourceSizeBytes": 1519199,
+      "books": 66,
+      "chapters": 1189,
+      "verses": 31021,
+      "footnotes": 1013,
+      "compatibility": "Stillbrook 2 pack schema 1, 66-book canon",
+      "file": "bible/cuvt.pack",
+      "sha256": "bb1f32ea140a2f0a66ca11ac09db500505d4bd9a055b5b5001835ccc01c1e11a",
+      "sizeBytes": 1252791
+    }
+  ],
+  "crossReferences": {
+    "id": "openbible-cross-references",
+    "title": "Bible Cross References",
+    "attribution": "OpenBible.info",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "rightsUrl": "https://www.openbible.info/labs/cross-references/",
+    "sourceUrl": "https://a.openbible.info/data/cross-references.zip",
+    "sourceSha256": "650cafbdfe06458e78c67f33ce57cd11162de867f5842240846863e96bcd62f2",
+    "sourceSizeBytes": 1984079,
+    "version": "2026-11-23",
+    "links": 344799,
+    "excluded": 0,
+    "compatibility": "Stillbrook 2 pack schema 1, normalized references, ranked by source votes",
+    "file": "bible/cross-references.pack",
+    "sha256": "179cca13ebf6b34f6d73c8d9a540815bb0bb19bb679ed0db312a86096804e6e3",
+    "sizeBytes": 1370638
+  },
+  "differingChapterEndings": {
+    "JHN.7": {
+      "kjv": 53,
+      "web": 53,
+      "bsb": 53,
+      "cuvs": 52,
+      "cuvt": 52
+    },
+    "ROM.14": {
+      "kjv": 23,
+      "web": 26,
+      "bsb": 23,
+      "cuvs": 23,
+      "cuvt": 23
+    },
+    "ROM.16": {
+      "kjv": 27,
+      "web": 25,
+      "bsb": 27,
+      "cuvs": 27,
+      "cuvt": 27
+    },
+    "3JN.1": {
+      "kjv": 14,
+      "web": 14,
+      "bsb": 14,
+      "cuvs": 15,
+      "cuvt": 15
+    },
+    "REV.12": {
+      "kjv": 17,
+      "web": 17,
+      "bsb": 17,
+      "cuvs": 18,
+      "cuvt": 18
+    }
+  }
+}

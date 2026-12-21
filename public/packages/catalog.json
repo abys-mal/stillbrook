@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "id": "quiet-reflection",
+      "category": "collections",
+      "title": [
+        "Quiet reflection",
+        "安静默想",
+        "安靜默想"
+      ],
+      "description": [
+        "Three short Scripture collections for quiet reflection.",
+        "三组适合安静默想的经文。",
+        "三組適合安靜默想的經文。"
+      ],
+      "version": 1,
+      "language": "en-zh",
+      "compatible": 1,
+      "attribution": "Stillbrook editorial references",
+      "source": "/data/content-sources.txt",
+      "license": "Original Stillbrook curation. Scripture follows the open edition’s terms.",
+      "url": "/packages/quiet-reflection-v1.sbpack",
+      "bytes": 2819,
+      "sha256": "9fa9343a189e5646f189d3ff8cb43951bd51eb6456a3ac79aa209c0e53c719a9"
+    },
+    {
+      "id": "walk-in-peace",
+      "category": "plans",
+      "title": [
+        "A week of peace",
+        "平安的一周",
+        "平安的一週"
+      ],
+      "description": [
+        "One short devotional reading each day for seven days.",
+        "每天一段简短灵修经文，共七天。",
+        "每天一段簡短靈修經文，共七天。"
+      ],
+      "version": 1,
+      "language": "en-zh",
+      "compatible": 1,
+      "attribution": "Stillbrook editorial references",
+      "source": "/data/content-sources.txt",
+      "license": "Original Stillbrook curation. Scripture follows the open edition’s terms.",
+      "url": "/packages/walk-in-peace-v1.sbpack",
+      "bytes": 2459,
+      "sha256": "d1e115e062803f0c04185315b36a0f98187eced5d2c726df456545e73b5b23f1"
+    }
+  ]
+}

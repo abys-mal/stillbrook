@@ -1,0 +1,120 @@
+{
+  "id": "walk-in-peace",
+  "version": 1,
+  "schema": 1,
+  "entries": [
+    {
+      "id": "walk-in-peace-week",
+      "title": [
+        "A week of peace",
+        "平安的一周",
+        "平安的一週"
+      ],
+      "description": [
+        "Read and reflect on peace throughout Scripture.",
+        "阅读并默想圣经中关于平安的经文。",
+        "閱讀並默想聖經中關於平安的經文。"
+      ],
+      "days": [
+        [
+          {
+            "first": {
+              "book": "PSA",
+              "chapter": 4,
+              "verse": 6
+            },
+            "last": {
+              "book": "PSA",
+              "chapter": 4,
+              "verse": 8
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "NUM",
+              "chapter": 6,
+              "verse": 24
+            },
+            "last": {
+              "book": "NUM",
+              "chapter": 6,
+              "verse": 26
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "ISA",
+              "chapter": 26,
+              "verse": 1
+            },
+            "last": {
+              "book": "ISA",
+              "chapter": 26,
+              "verse": 4
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "JHN",
+              "chapter": 14,
+              "verse": 25
+            },
+            "last": {
+              "book": "JHN",
+              "chapter": 14,
+              "verse": 27
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "ROM",
+              "chapter": 12,
+              "verse": 14
+            },
+            "last": {
+              "book": "ROM",
+              "chapter": 12,
+              "verse": 18
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "PHP",
+              "chapter": 4,
+              "verse": 4
+            },
+            "last": {
+              "book": "PHP",
+              "chapter": 4,
+              "verse": 9
+            }
+          }
+        ],
+        [
+          {
+            "first": {
+              "book": "COL",
+              "chapter": 3,
+              "verse": 12
+            },
+            "last": {
+              "book": "COL",
+              "chapter": 3,
+              "verse": 17
+            }
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Stillbrook",
+  "version": "0.1.0",
+  "identifier": "org.stillbrook.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev -- --port 1420 --strictPort",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "Stillbrook",
+        "maximized": true,
+        "width": 1200,
+        "height": 840,
+        "minWidth": 440,
+        "minHeight": 560,
+        "backgroundColor": "#F7F6EF"
+      }
+    ],
+    "security": {
+      "capabilities": ["main"],
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost https://account-media.s3.amazonaws.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; media-src 'self' blob: https://www.audiotreasure.com https://media.fhl.net https://publicdomainaudiobibles.com https://account-media.s3.amazonaws.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "plugins": { "updater": { "pubkey": "", "requireSignedVersion": true } },
+  "bundle": {
+    "active": false,
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  }
+}

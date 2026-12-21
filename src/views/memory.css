@@ -1,0 +1,156 @@
+@layer components {
+  .memory-view { max-width: 880px; margin-inline: auto; }
+  .memory-due { display: flex; align-items: center; gap: .95rem; }
+  .memory-due > strong { color: var(--accent); font: 400 clamp(2.7rem, 6vw, 3.65rem)/1 var(--display); font-variant-numeric: tabular-nums; }
+  .memory-review { background: var(--wash); }
+  .memory-view h2 { font-size: 1.12rem; font-weight: 680; }
+  .memory-view > .page-heading { margin-bottom: 1.2rem; }
+  .memory-tabs {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 5px;
+    border-bottom: 1px solid var(--line); margin-bottom: 19px; padding-bottom: 5px;
+  }
+  .memory-tabs .button { font-weight: 650; min-height: 42px; }
+  .memory-tabs .button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
+  .memory-review, .memory-finish, .memory-practice-card, .memory-prompt, .memory-library-page {
+    padding: clamp(17px, 3vw, 28px); border: 1px solid var(--line);
+    border-radius: var(--radius); background: var(--surface);
+  }
+  .memory-review-heading, .memory-section-header, .memory-question-bar {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .memory-review-heading p, .memory-practice-card header p { margin-top: 5px; font-size: .9rem; }
+  .memory-review-heading > .button { flex: none; }
+  .memory-stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 118px), 1fr));
+    gap: 12px; padding: 16px 0; margin-top: 15px; border-top: 1px solid var(--line);
+  }
+  .memory-stats dt { color: var(--muted); font-size: .8rem; font-weight: 600; }
+  .memory-stats dd {
+    margin-top: .25rem; color: var(--text); font-family: var(--display);
+    font-size: 1.65rem; font-variant-numeric: tabular-nums;
+  }
+  .memory-upcoming { margin-top: 24px; }
+  .memory-upcoming h2 { margin-bottom: 10px; }
+  .memory-card-list { list-style: none; margin: 10px 0 0; padding: 0; }
+  .memory-card-list > li {
+    min-width: 0; display: flex; justify-content: space-between; align-items: center; gap: 6px 16px;
+    border-top: 1px solid var(--line); padding: 13px 0;
+  }
+  .memory-card-list > li > div { min-width: 0; }
+  .memory-card-list strong { display: block; font-size: .97rem; overflow-wrap: anywhere; }
+  .memory-card-list .muted, .memory-card-list time { font-size: .82rem; color: var(--muted); }
+  .memory-card-list .memory-empty { justify-content: flex-start; color: var(--accent); gap: 10px; }
+  .memory-library { display: grid; grid-template-columns: minmax(160px, 210px) minmax(0, 1fr); gap: 19px; }
+  .memory-library-page { min-width: 0; }
+  .memory-collection-picker { display: grid; align-content: start; justify-items: start; gap: 13px; }
+  .memory-collection-picker form, .memory-collection-picker .field { width: 100%; }
+  .memory-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 12px; }
+  .memory-fields { display: grid; gap: 13px; }
+  .memory-fields > .button { justify-self: start; }
+  .memory-practice-card { background: transparent; border: 0; padding-inline: 0; }
+  .memory-practice-card .memory-fields { gap: 1rem; }
+  .memory-practice-card .memory-fields > .button { margin-block-start: .3rem; }
+  .technique-picker { display: grid; gap: .55rem; }
+  .technique-picker legend { font-weight: 650; margin-block-end: .5rem; }
+  .technique-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: .55rem; }
+  .memory-technique { display: grid; align-content: start; gap: .28rem; min-height: 76px; padding: .65rem .75rem; cursor: pointer;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  .memory-technique:has(:checked) { background: var(--accent-soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .memory-technique:has(:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; }
+  .memory-technique:hover { border-color: var(--accent); }
+  .memory-technique strong { color: var(--text); font-size: .91rem; }
+  .memory-technique span { color: var(--muted); font-size: .83rem; line-height: 1.45; }
+  .secondary-techniques .memory-technique { min-height: 43px; align-content: center; padding-block: .35rem; }
+  .memory-practice-card .memory-options { border-top: 1px solid var(--line); margin: 0; padding-top: .26rem; }
+  .technique-options summary span { font-size: .84rem; color: var(--muted); }
+  .technique-options h3 { font-size: .84rem; margin: .6rem 0 .28rem; color: var(--muted); }
+  .practice-options .memory-form-grid { margin-block-start: .5rem; }
+  .memory-practice-card, .memory-add, .memory-preset-actions { display: grid; gap: 12px; }
+  .memory-add, .memory-preset-actions, .memory-inline-confirm { margin: 15px 0 10px; }
+  .memory-preset-actions { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .memory-add > .button { justify-self: start; }
+  .memory-row-actions { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+  .memory-row-actions .button { min-height: 36px; font-size: .8rem; }
+  .memory-row-actions summary { cursor: pointer; color: var(--accent); font-size: .8rem; padding: 5px 2px; }
+  .memory-row-actions select {
+    width: 100%; max-width: 215px; background: var(--surface);
+    color: var(--text); border: 1px solid var(--input-line); border-radius: 6px; padding: 5px;
+  }
+  .memory-inline-confirm { border-inline-start: 2px solid var(--line); padding-inline-start: 10px; }
+  .memory-section-header + .status { margin-top: 12px; }
+
+  .memory-question, .memory-finish { max-width: 760px; margin-inline: auto; }
+  .memory-question:focus { outline: none; }
+  .memory-question-bar h1, .memory-finish h1 {
+    font: 400 clamp(1.85rem, 3.5vw, 2.8rem)/1.15 var(--display);
+    letter-spacing: -.035em; margin-top: .22rem;
+  }
+  .memory-session-progress { display: flex; align-items: center; gap: 14px; margin: 17px 0; color: var(--muted); font-size: .82rem; }
+  .memory-session-progress progress { flex: 1 1 auto; min-width: 0; height: 8px; accent-color: var(--accent); }
+  .memory-prompt { display: grid; gap: 16px; background: var(--surface); border: 0; border-block: 1px solid var(--line); border-radius: 0; padding-inline: clamp(0px, 2vw, 20px); }
+  .app-shell:has(.memory-question) .sidebar-streak { display: none; }
+  .memory-scripture:lang(zh), .memory-piece-list:lang(zh) { line-break: strict; }
+  .memory-prompt > .button, .memory-prompt form > .button { justify-self: start; }
+  .memory-prompt-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 9px; }
+  .memory-prompt-meta span { color: var(--muted); font-size: .82rem; }
+  .memory-prompt > p { color: var(--muted); font-size: .93rem; }
+  .memory-prompt form { display: grid; gap: 16px; min-width: 0; }
+  .memory-scripture {
+    font: 400 clamp(1.12rem, 2.2vw, 1.5rem)/1.65 var(--scripture);
+    overflow-wrap: break-word; margin: 0;
+  }
+  .memory-scripture.memory-cloze { line-height: 2.1; }
+  .memory-blank {
+    display: inline-block; max-inline-size: 7.5rem; height: 1.6em; margin: 1px 3px; padding: 0 5px;
+    border: 0; border-bottom: 1px solid var(--accent); background: var(--accent-soft); color: var(--text);
+    border-radius: 4px 4px 0 0; text-align: center; font: inherit;
+  }
+  .memory-blank.han-blank { width: 2.05em; }
+  .memory-cues { color: var(--accent); letter-spacing: .025em; }
+  .memory-masked { color: var(--accent); opacity: .8; }
+  .memory-options { margin-block: .75rem; }
+  .memory-options summary { color: var(--accent); cursor: pointer; width: fit-content; padding-block: .35rem; }
+  .memory-options .inline-actions { row-gap: .25rem; }
+  .memory-part { color: var(--muted); font-size: .88rem; }
+  .memory-phrase-control { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .7rem; }
+  .memory-options .toggle { padding-inline: .4rem; }
+  .memory-answer textarea {
+    min-height: 104px; width: 100%; resize: vertical; padding: 10px 12px; border: 1px solid var(--input-line);
+    border-radius: 7px; background: var(--background); color: var(--text);
+    font: 400 1.05rem/1.65 var(--scripture);
+  }
+  .memory-grade-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 110px), 1fr)); gap: 8px; }
+  .memory-grade-grid kbd { font-size: .75rem; font-family: inherit; opacity: .8; }
+  .memory-arrangement {
+    min-height: 72px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--background);
+  }
+  .memory-piece-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .memory-piece-list .button { min-height: 39px; max-width: 100%; padding: 5px 9px; text-align: start; white-space: normal; font: 400 1rem/1.45 var(--scripture); }
+  .memory-feedback { display: grid; gap: 5px; padding: 12px 13px; border-inline-start: 2px solid var(--input-line); background: var(--background); }
+  .memory-feedback.affirmation { border-inline-start-color: var(--accent); background: var(--accent-soft); }
+  .memory-feedback h3 { margin: 0 0 2px; font-size: 1.02rem; }
+  .memory-feedback p { overflow-wrap: anywhere; font-size: .88rem; }
+  .memory-feedback blockquote { margin-block: .25rem .55rem; }
+  .memory-feedback mark { color: var(--text); background: var(--error-bg); padding: 1px 3px; border-radius: 2px; }
+  .memory-prompt + .status { margin-top: 12px; }
+  .memory-finish .button { margin-top: 10px; }
+}
+
+@layer responsive {
+  @media(max-width: 620px) {
+    .memory-library { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .memory-card-list > li { flex-wrap: wrap; }
+    .memory-preset-actions { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media(max-width: 430px) {
+    .memory-tabs { gap: 2px; }
+    .memory-tabs .button { padding-inline: .4rem; font-size: .78rem; }
+    .memory-tabs .button svg { width: 14px; }
+    .memory-review-heading > .button { flex: 0 1 auto; }
+    .memory-question-bar > .button { min-height: 36px; }
+    .memory-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .technique-grid { grid-template-columns: minmax(0, 1fr); }
+    .secondary-techniques { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .memory-question { animation: surface-arrive var(--motion-standard) var(--motion-ease); }
+}

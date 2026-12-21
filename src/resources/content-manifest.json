@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "pack": "stillbrook-editorial-resources-2026-11",
+  "locales": ["en", "zh-Hans", "zh-Hant"],
+  "source": "Original Stillbrook editorial content grounded in canonical Scripture references",
+  "rights": "Project-authored content under Stillbrook Source-Available License v1.0. Scripture quotations follow the source edition’s rights.",
+  "datasets": {
+    "plans": {"format": 1, "entry": "plans.ts", "count": 13},
+    "collections": {"format": 1, "entry": "collections.ts", "count": 36},
+    "quizzes": {"format": 1, "entry": "quizzes.ts", "legacy": 80, "count": 453}
+  }
+}

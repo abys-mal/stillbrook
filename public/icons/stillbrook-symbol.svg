@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Stillbrook stream and cross</title>
+  <g fill="none" stroke="#284c3f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 8v17c0 7.6-15 7.8-15 16.1 0 5.8 8.4 7.3 16 8.2 7.1.8 14.5 2.3 16 6.7"/>
+    <path d="M20.5 19H44"/>
+    <path d="M19 55.5c3.3 1.6 7.8 2.4 12 2.5" stroke-width="3.2"/>
+  </g>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "id": "quiet-reflection",
+  "version": 1,
+  "schema": 1,
+  "entries": [
+    {
+      "id": "quiet-reflection-steadfast",
+      "title": [
+        "Steadfast hope",
+        "坚定的盼望",
+        "堅定的盼望"
+      ],
+      "passages": [
+        {
+          "first": {
+            "book": "PSA",
+            "chapter": 27,
+            "verse": 13
+          },
+          "last": {
+            "book": "PSA",
+            "chapter": 27,
+            "verse": 14
+          }
+        },
+        {
+          "first": {
+            "book": "ISA",
+            "chapter": 40,
+            "verse": 28
+          },
+          "last": {
+            "book": "ISA",
+            "chapter": 40,
+            "verse": 31
+          }
+        },
+        {
+          "first": {
+            "book": "ROM",
+            "chapter": 15,
+            "verse": 13
+          },
+          "last": {
+            "book": "ROM",
+            "chapter": 15,
+            "verse": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "quiet-reflection-shelter",
+      "title": [
+        "A place of shelter",
+        "安身之处",
+        "安身之處"
+      ],
+      "passages": [
+        {
+          "first": {
+            "book": "PSA",
+            "chapter": 46,
+            "verse": 1
+          },
+          "last": {
+            "book": "PSA",
+            "chapter": 46,
+            "verse": 3
+          }
+        },
+        {
+          "first": {
+            "book": "PSA",
+            "chapter": 121,
+            "verse": 1
+          },
+          "last": {
+            "book": "PSA",
+            "chapter": 121,
+            "verse": 8
+          }
+        },
+        {
+          "first": {
+            "book": "MAT",
+            "chapter": 11,
+            "verse": 28
+          },
+          "last": {
+            "book": "MAT",
+            "chapter": 11,
+            "verse": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "quiet-reflection-gratitude",
+      "title": [
+        "Practicing gratitude",
+        "操练感恩",
+        "操練感恩"
+      ],
+      "passages": [
+        {
+          "first": {
+            "book": "PSA",
+            "chapter": 103,
+            "verse": 1
+          },
+          "last": {
+            "book": "PSA",
+            "chapter": 103,
+            "verse": 5
+          }
+        },
+        {
+          "first": {
+            "book": "COL",
+            "chapter": 3,
+            "verse": 12
+          },
+          "last": {
+            "book": "COL",
+            "chapter": 3,
+            "verse": 17
+          }
+        },
+        {
+          "first": {
+            "book": "1TH",
+            "chapter": 5,
+            "verse": 16
+          },
+          "last": {
+            "book": "1TH",
+            "chapter": 5,
+            "verse": 18
+          }
+        }
+      ]
+    }
+  ]
+}

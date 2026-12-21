@@ -1,0 +1,60 @@
+import type { Language } from '../lib/profile';
+
+const labels = {
+  intro: ['A record of your time with Scripture.', '记录与你同在的经文时光。', '記錄你親近經文的時光。'],
+  todayDone: ['You made time for Scripture today.', '今天你已留出时间亲近经文。', '今天你已留出時間親近經文。'],
+  todayOpen: ['There’s time for a quiet moment with Scripture.', '随时可以留一段安静的时间读经。', '隨時可以留一段安靜的時間讀經。'],
+  recent: ['Recent Scripture activity', '最近的经文活动', '最近的經文活動'],
+  history: ['View streak history', '查看连续记录', '查看連續紀錄'],
+  today: ['Today', '今日', '今日'],
+  current: ['Current streak', '当前连续天数', '目前連續天數'],
+  longest: ['Longest streak', '最长连续天数', '最長連續天數'],
+  active: ['Active days', '参与天数', '參與天數'],
+  activeDay: ['Active', '有经文活动', '有經文活動'],
+  protected: ['Protected', '已保护', '已保護'],
+  noActivity: ['No activity', '无活动', '無活動'],
+  freeze: ['Streak freezes', '连续记录保护次数', '連續紀錄保護次數'],
+  autoFreeze: ['Use a freeze automatically', '自动使用保护次数', '自動使用保護次數'],
+  freezeHelp: ['A freeze can protect a missed day when one is available.', '有可用次数时可保护中断的一天。', '有可用次數時可保護中斷的一天。'],
+  welcomeBack: ['Welcome back. Each day is a chance to begin again.', '欢迎回来。每天都可以重新开始。', '歡迎回來。每天都可以重新開始。'],
+  reminder: ['If you have a quiet moment this evening, Scripture is here for you.', '如果今晚有一点安静的时间，随时可以读一读经文。', '如果今晚有一點安靜的時間，隨時可以讀一讀經文。'],
+  notify: ['Allow device reminders', '允许设备提醒', '允許裝置提醒'],
+  permissionGranted: ['Device reminders allowed.', '已允许设备提醒。', '已允許裝置提醒。'],
+  permissionDenied: ['You can change reminder permissions in your browser.', '可在浏览器设置中更改提醒权限。', '可在瀏覽器設定中更改提醒權限。'],
+  reminderHelp: ['While Stillbrook is open, evening reminders appear on Home and Progress. Your browser can also show a device reminder if you allow it.', 'Stillbrook 打开时，傍晚提醒会显示在主页和进度页面。允许后，浏览器也可发送设备提醒。', 'Stillbrook 開啟時，傍晚提醒會顯示在首頁和進度頁面。允許後，瀏覽器也可傳送裝置提醒。'],
+  nativeReminderHelp: ['While Stillbrook is open, evening reminders appear on Home and Progress.', 'Stillbrook 打开时，傍晚提醒会显示在主页和进度页面。', 'Stillbrook 開啟時，傍晚提醒會顯示在首頁和進度頁面。'],
+  clock: ['Check the device date and time to resume credit for new activity.', '请检查设备的日期和时间，以继续记录新的活动。', '請檢查裝置的日期和時間，以繼續記錄新的活動。'],
+  level: ['Level', '等级', '等級'],
+  xp: ['XP', '经验值', '經驗值'],
+  goals: ['Daily goals', '每日目标', '每日目標'],
+  goalReading: ['Chapters read or listened to', '已阅读或收听的章节', '已閱讀或收聽的章節'],
+  goalMemory: ['New memory cards learned', '已学会的新背诵卡片', '已學會的新背誦卡片'],
+  trackReading: ['Track a daily reading goal', '跟踪每日阅读目标', '追蹤每日閱讀目標'],
+  trackMemory: ['Track a daily memory goal', '跟踪每日背诵目标', '追蹤每日背誦目標'],
+  goalHelp: ['Goal tracking is optional. Your daily Memory setting still controls the review queue.', '目标跟踪可选。每日背诵设置仍控制复习队列。', '目標追蹤可選。每日背誦設定仍控制複習佇列。'],
+  goalDone: ['Goal reached', '已达成目标', '已達成目標'],
+  noGoals: ['Set a daily goal whenever it would be helpful.', '需要时可以设置每日目标。', '需要時可以設定每日目標。'],
+  calendar: ['Activity calendar', '活动日历', '活動日曆'],
+  earlier: ['Previous month', '上个月', '上個月'],
+  later: ['Next month', '下个月', '下個月'],
+  reading: ['Scripture reading', '经文阅读', '經文閱讀'],
+  chapters: ['Unique chapters completed', '已完成章节数', '已完成章節數'],
+  books: ['Books completed', '已完成书卷数', '已完成書卷數'],
+  memory: ['Scripture Memory', '经文背诵', '經文背誦'],
+  learned: ['Cards learned', '已学会的卡片', '已學會的卡片'],
+  mastered: ['Cards mastered', '已掌握的卡片', '已掌握的卡片'],
+  reviews: ['Successful reviews', '成功复习次数', '成功複習次數'],
+  achievements: ['Achievements', '成就', '成就'],
+  earned: ['Earned', '已获得', '已獲得'],
+  upcoming: ['Still ahead', '尚未获得', '尚未獲得'],
+  loadFailed: ['Progress could not be opened. Your reading and memory data remain saved.', '无法打开进度。阅读和背诵记录仍已保存。', '無法開啟進度。閱讀和背誦紀錄仍已儲存。'],
+  day: ['day', '天', '天'],
+  days: ['days', '天', '天'],
+} satisfies Record<string, [string, string, string]>;
+
+const localeIndex = { en: 0, 'zh-Hans': 1, 'zh-Hant': 2 };
+export type ProgressCopy = { [Key in keyof typeof labels]: string };
+export function progressCopy(language: Language): ProgressCopy {
+  return Object.fromEntries(Object.entries(labels).map(([key, values]) => [key, values[localeIndex[language]]])) as ProgressCopy;
+}
+export const localize = (language: Language, values: readonly [string, string, string]) => values[localeIndex[language]];

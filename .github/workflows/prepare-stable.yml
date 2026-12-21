@@ -1,0 +1,58 @@
+name: Prepare stable release artifacts
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Approved stable version matching the source and Tauri configuration
+        required: true
+        type: string
+      commit:
+        description: Exact reviewed commit on the official default branch
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stillbrook-stable-preparation
+  cancel-in-progress: false
+
+jobs:
+  signed:
+    if: github.event.repository.private == false && github.repository != 'abys-mal/stillbrook-dev' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && inputs.commit == github.sha
+    runs-on: windows-2025
+    environment: stable-release
+    env:
+      RUSTUP_TOOLCHAIN: 1.100.0
+      STILLBROOK_RELEASE_VERSION: ${{ inputs.version }}
+      STILLBROOK_RELEASE_COMMIT: ${{ inputs.commit }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 24.21.0
+          cache: npm
+      - run: node tools/check-release-content.mjs source
+      - run: node tools/check-release-content.mjs inputs
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: rustup toolchain install 1.100.0 --profile minimal --target x86_64-pc-windows-msvc
+      - run: cargo test --locked --manifest-path src-tauri/Cargo.toml
+      - name: Stage Windows x64 installer and portable executable
+        run: node tools/prepare-stable-release.mjs build
+      - name: Sign and verify the version-bound NSIS update
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: node tools/prepare-stable-release.mjs sign
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: stillbrook-${{ inputs.version }}-stable-draft
+          path: .release/stable/
+          if-no-files-found: error
+          include-hidden-files: true

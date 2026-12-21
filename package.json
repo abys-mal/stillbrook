@@ -1,0 +1,46 @@
+{
+  "name": "stillbrook",
+  "version": "0.1.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "node tools/check-bible-packs.mjs && node tools/prepare-featured-passages.mjs && node tools/check-resource-pack.mjs && node tools/prepare-quizzes.mjs && node tools/check-creator-pack.mjs && node tools/prepare-content-packs.mjs && node tools/acquire-audio.mjs",
+    "build": "vite build",
+    "verify:public": "node tools/check-release-content.mjs",
+    "build:pages": "node tools/prepare-pages.mjs",
+    "build:public": "npm run verify:public -- inputs && npm run prebuild && vite build --outDir dist-public && npm run verify:public -- output",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "tauri": "tauri",
+    "desktop:build": "tauri build --no-bundle",
+    "desktop:installer": "tauri build --config src-tauri/tauri.nsis.conf.json --bundles nsis",
+    "desktop:public": "npm run verify:public -- inputs && tauri build --config src-tauri/tauri.public.conf.json --no-bundle"
+  },
+  "dependencies": {
+    "@lucide/svelte": "1.82.0",
+    "@tauri-apps/api": "2.12.5",
+    "idb": "8.0.4",
+    "opencc-js": "1.4.2",
+    "pdfjs-dist": "6.5.438",
+    "svelte": "5.59.2"
+  },
+  "overrides": {
+    "workbox-build": { "glob": "14.0.9" }
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.2",
+    "@tauri-apps/cli": "2.12.6",
+    "@types/node": "^24.0.0",
+    "svelte-check": "4.7.8",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.2"
+  }
+}

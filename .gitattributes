@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.wav binary
+*.pdf binary
+*.pack binary
+
+# Preserve the exact upstream OFL files and their pinned byte checksums.
+/public/creator/fonts/*-OFL.txt -text -whitespace

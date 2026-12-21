@@ -1,0 +1,10 @@
+@layer components {
+  .reader-editions-mode { display: grid; grid-column: 1 / -1; gap: .7rem; }
+  .reader-appearance, .reader-appearance-options { display: grid; gap: .8rem; }
+  .reader-appearance-options { grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr)); }
+  .reader-size { display: flex; gap: .6rem; align-items: center; justify-content: space-between; }
+  .reader-advanced { border-top: 1px solid var(--line); }
+  .reader-advanced summary { display: flex; justify-content: space-between; align-items: center; color: var(--accent); cursor: pointer; padding: .65rem 0; list-style: none; }
+  .reader-advanced[open] summary svg { transform: rotate(180deg); }
+}
+

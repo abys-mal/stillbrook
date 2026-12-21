@@ -1,0 +1,67 @@
+@layer components {
+  .progress-page { max-width: 1000px; }
+  .progress-overview { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); }
+  .progress-overview .progress-streak { background: var(--wash); display: grid; align-content: center; }
+  .progress-overview .progress-history { background: var(--surface); }
+  .progress-detail .progress-card, .progress-achievements { background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding-inline: 0; }
+  .progress-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; margin-top: 15px; }
+  .progress-card { min-width: 0; padding: clamp(15px, 2.5vw, 24px); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .progress-card h2 { font: 400 1.18rem/1.35 var(--display); }
+  .progress-card-title, .progress-section-head, .progress-inline dd, .progress-meter-line { display: flex; align-items: center; gap: .5rem; }
+  .progress-card-title > svg, .progress-inline svg { color: var(--accent); flex: none; }
+  .progress-big { margin: .33rem 0 .75rem; font: clamp(2.15rem, 5vw, 3.1rem)/1.2 var(--display); font-variant-numeric: lining-nums tabular-nums; }
+  .progress-big small { font: 500 .85rem/1.2 "Segoe UI", system-ui, sans-serif; color: var(--muted); }
+  .progress-inline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; }
+  .progress-inline dt { color: var(--muted); font-size: .76rem; overflow-wrap: anywhere; }
+  .progress-inline dd { margin-top: .25rem; font-weight: 650; font-variant-numeric: tabular-nums; gap: .3rem; }
+  .progress-section-head { justify-content: space-between; margin-bottom: .8rem; }
+  .progress-section-head .button { padding-inline: .4rem; }
+  .progress-meter-line { font-size: .79rem; color: var(--muted); flex-wrap: wrap; }
+  .progress-meter-line progress { flex: 1 1 8rem; }
+  .progress-page progress { appearance: none; width: 100%; height: .46rem; border: 0; border-radius: 1rem; overflow: hidden; background: var(--accent-soft); accent-color: var(--accent); }
+  .progress-page progress::-webkit-progress-bar { background: var(--accent-soft); }
+  .progress-page progress::-webkit-progress-value { background: var(--accent); border-radius: 1rem; }
+  .progress-page progress::-moz-progress-bar { background: var(--accent); border-radius: 1rem; }
+  .progress-goal + .progress-goal { margin-top: 13px; }
+  .progress-goal p, .progress-statistics dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: .45rem; font-size: .85rem; }
+  .progress-goal p span, .progress-statistics dd { flex: none; font-variant-numeric: tabular-nums; }
+  .progress-goal small { color: var(--accent); }
+  .progress-statistics { margin-top: 17px; border-top: 1px solid var(--line); padding-top: 15px; }
+  .progress-statistics dl { color: var(--muted); margin: .45rem 0 1rem; display: grid; gap: .3rem; }
+  .progress-statistics dl:last-child { margin-bottom: 0; }
+  .progress-month { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; margin: .55rem 0; text-align: center; }
+  .progress-month strong { font-size: .92rem; }
+  .progress-month button { min-width: 38px; }
+  .progress-calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; text-align: center; }
+  .progress-weekday { color: var(--muted); font-size: clamp(.63rem, 1.4vw, .78rem); }
+  .progress-calendar time { display: grid; place-items: center; min-height: 30px; min-width: 0; padding-block: .25rem; font-size: .8rem; color: var(--muted); border-radius: 4px; border: 1px solid var(--line); }
+  .progress-calendar .active-day, .progress-legend span:first-child i { background: var(--accent-soft); color: var(--accent); font-weight: 650; }
+  .progress-calendar .protected-day, .progress-legend span:last-child i { border: 1px dashed var(--input-line); }
+  .progress-calendar time.protected-day { display: flex; justify-content: center; gap: 3px; }
+  .progress-calendar .current-day { border-color: var(--accent); font-weight: 700; }
+  .progress-legend { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 12px; font-size: .73rem; color: var(--muted); }
+  .progress-legend span { display: inline-flex; align-items: center; gap: .27rem; }
+  .progress-legend i { display: block; width: .69rem; height: .69rem; border-radius: 2px; }
+  .progress-note { border-inline-start: 2px solid var(--input-line); padding: .4rem .8rem; color: var(--muted); font-size: .88rem; }
+  .progress-achievements { margin-top: 15px; }
+  .progress-achievements summary { color: var(--accent); cursor: pointer; font-weight: 650; }
+  .progress-achievements summary span:last-child { float: inline-end; font-size: .83rem; color: var(--muted); }
+  .progress-achievements ul { list-style: none; padding: 0; margin: .8rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.3rem; }
+  .progress-achievements li { min-width: 0; padding: .65rem 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: .45rem; }
+  .progress-achievement-icon { display: grid; place-items: center; background: var(--background); width: 31px; height: 31px; border-radius: 6px; color: var(--muted); }
+  .earned-achievement .progress-achievement-icon { background: var(--accent-soft); color: var(--accent); }
+  .progress-achievements li p, .progress-achievements li > span:last-child { color: var(--muted); font-size: .75rem; }
+  .progress-achievements li strong { font-size: .87rem; }
+  .home-progress-note { margin-top: 14px; }
+  .progress-goal.reached small, .progress-achievements[open] .earned-achievement, .progress-level h2 {
+    animation: route-arrive var(--motion-standard) var(--motion-ease);
+  }
+}
+@layer responsive {
+  @media (max-width: 720px) {
+    .progress-overview, .progress-detail, .progress-achievements ul { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 530px) {
+    .progress-overview { grid-template-columns: minmax(0, 1fr); }
+  }
+}
